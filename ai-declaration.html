@@ -6,46 +6,76 @@
 <title>Declaration of the Use of AI</title>
 
 <style>
-html,body{
-  margin:0;
+html, body {
+  margin: 0;
+  padding: 0;
   font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial;
-  background:#000;
-  color:#fff;
+  background: #000;
+  color: #fff;
 }
 
-#container{
-  min-height:100vh;
-  display:flex;
-  align-items:center;
-  justify-content:center;
-  padding:24px;
-  box-sizing:border-box;
+/* Use a wrapper instead of flexing body */
+#wrapper {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 24px;
+  display: flex;
+  justify-content: center;
+  pointer-events: auto;
 }
 
-#card{
-  max-width:720px;
-  width:100%;
-  border:2px solid #fff;
-  padding:24px;
-  box-sizing:border-box;
+/* Card */
+#card {
+  max-width: 720px;
+  width: 100%;
+  border: 2px solid #fff;
+  padding: 24px;
+  box-sizing: border-box;
+  pointer-events: auto;
 }
 
-h2{
-  margin:0 0 12px 0;
-  font-size:20px;
+/* Text */
+h2 {
+  margin: 0 0 12px 0;
+  font-size: 20px;
 }
 
-p{
-  margin:0;
-  font-size:14px;
-  line-height:1.5;
+p {
+  margin: 0 0 20px 0;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+/* Button */
+a.button {
+  display: inline-block;
+  text-decoration: none;
+  background: #fff;
+  color: #000;
+  border: 2px solid #fff;
+  padding: 10px 18px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  pointer-events: auto;
+}
+
+a.button:hover {
+  background: #000;
+  color: #fff;
+}
+
+@media (max-width: 520px) {
+  #card {
+    padding: 18px;
+  }
 }
 </style>
 </head>
 
 <body>
 
-<div id="container">
+<div id="wrapper">
   <div id="card">
     <h2>Declaration of the Use of AI</h2>
     <p>
@@ -54,6 +84,15 @@ p{
       This declaration does not affect the website's use or user experience,
       and is purely informative only.
     </p>
+
+    <a
+      class="button"
+      href="https://sites.google.com/hdsb.ca/stoneway/home"
+      target="_top"
+      rel="noopener noreferrer"
+    >
+      Acknowledge
+    </a>
   </div>
 </div>
 
